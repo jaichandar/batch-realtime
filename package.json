@@ -1,0 +1,26 @@
+{
+  "name": "queue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "seeder": "node client.js",
+    "job": "node jobs/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "dayjs": "^1.11.20",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1",
+    "node-cron": "^4.2.1",
+    "uuid": "^14.0.0"
+  }
+}
